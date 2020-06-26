@@ -20,7 +20,7 @@ Foreign Keys:
 
 
 ## AccountBalanceChange
-_comment: should answer query of "account that participated changed balances in given interval"_
+_comment: should answer query of "account that changed balances in given interval by given amount constrains"_
 
 PK:
 * Tuple(date[datetime], of[Account])
