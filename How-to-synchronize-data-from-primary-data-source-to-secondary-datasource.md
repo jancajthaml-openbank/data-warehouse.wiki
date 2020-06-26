@@ -49,7 +49,7 @@ first line is in format `[Currency] [Format]_[IsBalanceCheck]`
 * "currency" can be obtained by slicing [0:3] characters (first 3 chars are guaranteed to be currency)
 * "format" can be obtained by slicing [4:-2] characters (first 4 chars and last 2 chars are guaranteed not to be format)
 
-### obtain account balance history
+### obtain account balance changes
 
 to get account history one needs to start from account shapshot and then continue to list its respective events and reconstruct account state in given time.
 
