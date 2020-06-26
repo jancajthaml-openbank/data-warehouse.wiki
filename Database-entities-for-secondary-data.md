@@ -1,9 +1,13 @@
 ## Tenant
+_comment: standalone real entity_
+
 Partition + PK:
 * name[string]
 
 
 ## Account
+_comment: standalone real entity_
+
 Partition + PK:
 * Tuple(tenant[string], name[string])
 
@@ -16,6 +20,8 @@ Foreign Keys:
 
 
 ## AccountBalanceChange
+_comment: should answer query of "account that participated changed balances in given interval"_
+
 PK:
 * Tuple(date[datetime], of[Account])
 
@@ -30,6 +36,7 @@ Foreign Keys:
 
 
 ## AccountBalanceSnapshot
+_comment: should answer query of "get balance at time"_
 
 PK:
 * Tuple(date[datetime], of[Account])
