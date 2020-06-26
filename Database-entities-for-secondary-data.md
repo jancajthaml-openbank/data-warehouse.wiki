@@ -30,14 +30,13 @@ Foreign Keys:
 
 
 ## AccountBalanceSnapshot
+
 PK:
 * Tuple(date[datetime], of[Account])
 
 Partition:
 * date[datetime]
 
-Fields:
-* balance[decimal]
-
 Foreign Keys:
+* amount[decimal]
 * of[Account]
