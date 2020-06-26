@@ -36,7 +36,7 @@ would yield 3 accounts `A`, `B` and `C`
 
 ### obtain meta data
 
-to get meta data of such account `A` one needs to get its first snapshot and parse its first line
+to get meta data of e.g. account `A` one needs to parse first line of first snapshot
 
 ```
 $ cat /data/t_demo/account/A/snapshot/0000000000'
