@@ -4,6 +4,8 @@ _comment: standalone real entity_
 Partition + PK:
 * name[string]
 
+on-conflict: is "name" is equal ok otherwise error
+
 
 ## Account
 _comment: standalone real entity_
@@ -17,6 +19,8 @@ Fields:
 
 Foreign Keys:
 * of[Tenant]
+
+on-conflict: is "tenant + name" are equal then fill empty values only with non empty values present in insert otherwise error
 
 
 ## AccountBalanceChange
@@ -34,6 +38,8 @@ Fields:
 Foreign Keys:
 * of[Account]
 
+on-conflict: is "date + of" are equal then sum "amount" otherwise error
+
 
 ## AccountBalanceSnapshot
 _comment: should answer query of "get balance at time"_
@@ -49,3 +55,5 @@ Fields:
 
 Foreign Keys:
 * of[Account]
+
+on-conflict: is "date + of" are equal then use latest "balance" otherwise error
