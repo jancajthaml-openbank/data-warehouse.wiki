@@ -40,6 +40,8 @@ $ EUR IBAN_F
 ```
 
 first line is in format `[Currency] [Format]_[IsBalanceCheck]`
+* "currency" can be obtained by slicing [0:3] characters (first 3 chars are guaranteed to be currency)
+* "format" can be obtained by slicing [4:-2] characters (first 4 chars and last 2 chars are guaranteed not to be format)
 
 ## obtain account balance history
 
