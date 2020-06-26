@@ -1,5 +1,5 @@
 ## Tenant
-_comment: standalone real entity_
+_comment: standalone real entity representing primary domain partition for all other data_
 
 Partition + PK:
 * name[string]
@@ -8,10 +8,10 @@ Partition + PK:
 
 
 ## Account
-_comment: standalone real entity_
+_comment: standalone real entity representing existence of account name under given tenant with given meta data_
 
 Partition + PK:
-* Tuple(tenant[string], name[string])
+* Tuple(tenant[string], of[Tenant])
 
 Fields:
 * currency[string]
