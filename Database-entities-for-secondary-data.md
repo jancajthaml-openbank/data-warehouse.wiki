@@ -4,7 +4,7 @@ _comment: standalone real entity_
 Partition + PK:
 * name[string]
 
-on-conflict: is "name" is equal ok otherwise error
+`on-conflict: if "name" is equal ok otherwise error`
 
 
 ## Account
@@ -20,7 +20,7 @@ Fields:
 Foreign Keys:
 * of[Tenant]
 
-on-conflict: is "tenant + name" are equal then fill empty values only with non empty values present in insert otherwise error
+`on-conflict: if "tenant + name" are equal then fill empty values only with non empty values present in insert otherwise error`
 
 
 ## AccountBalanceChange
@@ -38,7 +38,7 @@ Fields:
 Foreign Keys:
 * of[Account]
 
-on-conflict: is "date + of" are equal then sum "amount" otherwise error
+`on-conflict: if "date + of" are equal then sum "amount" otherwise error`
 
 
 ## AccountBalanceSnapshot
@@ -56,4 +56,4 @@ Fields:
 Foreign Keys:
 * of[Account]
 
-on-conflict: is "date + of" are equal then use latest "balance" otherwise error
+`on-conflict: if "date + of" are equal then use latest "balance" otherwise error`
