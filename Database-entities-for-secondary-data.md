@@ -16,6 +16,8 @@ Partition + PK:
 Fields:
 * currency[string]
 * format[string]
+* last_syn_snapshot[int]
+* last_syn_event[datetime]
 
 Foreign Keys:
 * of[Tenant]
